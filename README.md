@@ -10,5 +10,5 @@ A repo to save all hex files in robot PU book series
 
 | Folder | Source | Contents |
 | --- | --- | --- |
-| `coding-camp/` | Robot PU Coding Camp handouts | Session demo programs (01–32). Import any `.hex` into makecode.microbit.org |
+| `coding-camp/` | Robot PU Coding Camp handouts | Session demo programs (01–32) + `*-169.hex` pre-flashed channel-169 variants. Import any `.hex` into makecode.microbit.org |
 | `coding-adventure/` | Coding Adventures with Robot PU (Level_1 textbook) | `robotpupro-*.hex` demos — all 29 book projects. Import any `.hex` into makecode.microbit.org |
